@@ -42,7 +42,7 @@
     "node-cron": "^3.0.2",
     "otpauth": "^7.0.6",
     "pizzip": "^3.1.4",
-    "qrcode": "^1.5.1",
+    "qrcode": "^1.5.4",
     "socket.io": "^4.8.1",
     "swagger-ui-express": "^4.6.0",
     "winston": "^2.3.1",
