@@ -1,0 +1,30 @@
+.DS_Store
+.thumbs.db
+node_modules
+/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+mongo-data*
+.quasar
+report-templates
+custom-generator.js
+dist
+# Configuration files
+config.json
+report.json
+roles.json
+app-settings.json
+backend/src/config/config.json
+docker-compose.override.yml
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Version managers
+.tool-versions
